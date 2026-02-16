@@ -1,0 +1,65 @@
+# Python
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data (optional - uncomment if you don't want to track data files)
+# data/raw/*.csv
+# data/processed/*.csv
+
+# Models (optional - uncomment if you have saved model files)
+# *.pkl
+# *.joblib
+# *.h5
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Google Colab specific
+.config/
+
+# Selenium drivers
+chromedriver
+geckodriver
+*.exe
+
+# Personal/Sensitive
+*.pdf
+credentials.json
+.env
